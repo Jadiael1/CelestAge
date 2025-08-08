@@ -1,0 +1,422 @@
+[
+    [
+        {
+            "Name": "shirt",
+            "Graphic": "0x1517",
+            "Height/Capacity": 1,
+            "Weight": 1,
+            "Animation": 434,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 5,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "49 49",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "15 1 38 24"
+        },
+        {
+            "Name": "shirt",
+            "Graphic": "0x1518",
+            "Height/Capacity": 1,
+            "Weight": 1,
+            "Animation": 434,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 5,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "49 49",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "10 1 33 24"
+        }
+    ],
+    [
+        {
+            "Name": "fancy shirt",
+            "Graphic": "0x1EFD",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 435,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 8,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 44",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "13 0 42 21"
+        },
+        {
+            "Name": "fancy shirt",
+            "Graphic": "0x1EFE",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 435,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 8,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 44",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "1 0 30 21"
+        }
+    ],
+    [
+        {
+            "Name": "formal shirt",
+            "Graphic": "0x230F",
+            "Height/Capacity": 1,
+            "Weight": 1,
+            "Animation": 486,
+            "Quality/Layer/Light": 17,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 8,
+            "Flags": "Weapon, PartialHue, Wearable",
+            "Graphic pixel size width, height": "46 46",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "8 0 45 34"
+        },
+        {
+            "Name": "formal shirt",
+            "Graphic": "0x2310",
+            "Height/Capacity": 1,
+            "Weight": 1,
+            "Animation": 486,
+            "Quality/Layer/Light": 17,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 8,
+            "Flags": "Weapon, PartialHue, Wearable",
+            "Graphic pixel size width, height": "49 47",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "1 0 38 34"
+        }
+    ],
+    [
+        {
+            "Name": "checkered shirt",
+            "Graphic": "0x25EA",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 911,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 5,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 43",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "3 1 30 31"
+        },
+        {
+            "Name": "checkered shirt",
+            "Graphic": "0x25EB",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 911,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 5,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 43",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "13 1 40 31"
+        }
+    ],
+    [
+        {
+            "Name": "shirt",
+            "Graphic": "0x265F",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 733,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 5,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 40",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "7 1 35 35"
+        },
+        {
+            "Name": "shirt",
+            "Graphic": "0x2660",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 733,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 5,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 40",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "8 1 36 35"
+        }
+    ],
+    [
+        {
+            "Name": "shirt",
+            "Graphic": "0x2661",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 734,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 5,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 43",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "3 1 31 31"
+        },
+        {
+            "Name": "shirt",
+            "Graphic": "0x2662",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 734,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 5,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 43",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "12 1 40 31"
+        }
+    ],
+    [
+        {
+            "Name": "shirt",
+            "Graphic": "0x2663",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 735,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 5,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 44",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "3 1 30 33"
+        },
+        {
+            "Name": "shirt",
+            "Graphic": "0x2664",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 735,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 5,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 44",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "13 1 40 33"
+        }
+    ],
+    [
+        {
+            "Name": "shirt",
+            "Graphic": "0x2665",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 736,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 5,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 44",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "3 1 30 33"
+        },
+        {
+            "Name": "shirt",
+            "Graphic": "0x2666",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 736,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 5,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 44",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "13 1 40 33"
+        }
+    ],
+    [
+        {
+            "Name": "ninja shirt",
+            "Graphic": "0x2667",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 691,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 8,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 44",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "2 1 27 28"
+        },
+        {
+            "Name": "ninja shirt",
+            "Graphic": "0x2668",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 691,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 8,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 44",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "16 1 41 28"
+        }
+    ],
+    [
+        {
+            "Name": "elven shirt Male",
+            "Graphic": "0x2FBB",
+            "Height/Capacity": 2,
+            "Weight": 2,
+            "Animation": 907,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 20,
+            "Flags": "Weapon, Wearable",
+            "Graphic pixel size width, height": "44 44",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "0 0 40 36"
+        },
+        {
+            "Name": "elven shirt Male",
+            "Graphic": "0x2FBC",
+            "Height/Capacity": 2,
+            "Weight": 2,
+            "Animation": 908,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 20,
+            "Flags": "Weapon, Wearable",
+            "Graphic pixel size width, height": "44 44",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "0 0 39 36"
+        }
+    ],
+    [
+        {
+            "Name": "elven shirt",
+            "Graphic": "0x2FBD",
+            "Height/Capacity": 2,
+            "Weight": 2,
+            "Animation": 914,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 20,
+            "Flags": "Weapon, Wearable",
+            "Graphic pixel size width, height": "44 44",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "0 1 35 28"
+        },
+        {
+            "Name": "elven shirt",
+            "Graphic": "0x2FBE",
+            "Height/Capacity": 2,
+            "Weight": 2,
+            "Animation": 915,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 20,
+            "Flags": "Weapon, Wearable",
+            "Graphic pixel size width, height": "44 44",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "0 1 35 28"
+        }
+    ],
+    [
+        {
+            "Name": "ElvenShirt1_Male",
+            "Graphic": "0x3175",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 914,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 20,
+            "Flags": "Weapon, Wearable",
+            "Graphic pixel size width, height": "44 35",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "5 1 37 30"
+        },
+        {
+            "Name": "FShirt2_Chest",
+            "Graphic": "0x3178",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 914,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 20,
+            "Flags": "Weapon, Wearable",
+            "Graphic pixel size width, height": "44 35",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "6 1 38 30"
+        }
+    ],
+    [
+        {
+            "Name": "ElvenShirt2_Male",
+            "Graphic": "0x3176",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 915,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 20,
+            "Flags": "Weapon, Wearable",
+            "Graphic pixel size width, height": "44 36",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "3 1 38 31"
+        },
+        {
+            "Name": "FShirt1_Chest",
+            "Graphic": "0x3177",
+            "Height/Capacity": 1,
+            "Weight": 2,
+            "Animation": 915,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 20,
+            "Flags": "Weapon, Wearable",
+            "Graphic pixel size width, height": "44 36",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "5 1 40 31"
+        }
+    ],
+    [
+        {
+            "Name": "Shirt_Tux_south",
+            "Graphic": "0x9EFB",
+            "Height/Capacity": 1,
+            "Weight": 3,
+            "Animation": 1413,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 9,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 41",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "6 1 42 36"
+        },
+        {
+            "Name": "Shirt_Tux_east",
+            "Graphic": "0x9EFC",
+            "Height/Capacity": 1,
+            "Weight": 3,
+            "Animation": 1413,
+            "Quality/Layer/Light": 5,
+            "Quantity": 0,
+            "Hue": 0,
+            "StackingOffset/Unk4": 9,
+            "Flags": "Weapon, ArticleA, Wearable",
+            "Graphic pixel size width, height": "44 41",
+            "Graphic pixel offset xMin, yMin, xMax, yMax": "1 1 37 36"
+        }
+    ]
+]
