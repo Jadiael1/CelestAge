@@ -1,9 +1,6 @@
 using System;
 using Server;
-using Server.Mobiles;
 using Server.Items;
-using Server.Network;
-using Server.Engines.Help;
 
 namespace Shard.Startup
 {
@@ -25,9 +22,8 @@ namespace Shard.Startup
         private static void ApplyShardStartingLoadout(Mobile m)
         {
             if (m == null || m.Deleted) return;
-
+            LockAllLayers(m);
             m.Backpack?.Delete();
-
             int shirtHue = GetHueFromLayer(m, Layer.Shirt);
             int pantsHue = GetHueFromLayer(m, Layer.Pants);
             int outerLegsHue = GetHueFromLayer(m, Layer.OuterLegs);
@@ -40,6 +36,7 @@ namespace Shard.Startup
                 Movable = false,
             };
             m.AddItem(pack);
+
 
             Timer.DelayCall(TimeSpan.FromSeconds(1.0), () =>
             {
@@ -62,7 +59,7 @@ namespace Shard.Startup
                     ApplyHumanOrElfLoadout(m, isFemale, shirtHue, pantsHue, outerLegsHue, shoesHue, apronHue, robeHue);
                 }
             });
-            m.AddToBackpack(new Gold(600));
+            m.Backpack.DropItem(new Gold(600) { Location = new Point3D(63, 127, 0) });
 
 
 
@@ -78,7 +75,8 @@ namespace Shard.Startup
             Item robe = new Robe { Hue = robeHue };
             Item dagger = new Dagger() { LootType = LootType.Newbied };
             Item book = new RedBook() { LootType = LootType.Newbied };
-            Item spellBook = new Spellbook(); // Heal, Magic Arrow, Night Sight // Cure, Harm, Strength // Fireball, Poison, Teleport // Fire Field, Greater Heal, Lightning 
+            Spellbook spellBook = new Spellbook(); // Heal, Magic Arrow, Night Sight // Cure, Harm, Strength // Fireball, Poison, Teleport // Fire Field, Greater Heal, Lightning
+            FillStartingMagery(spellBook);
 
             // Os demais ficam com status padrão
 
@@ -96,25 +94,47 @@ namespace Shard.Startup
         private static void ApplyGargoyleLoadout(Mobile m, bool isFemale)
         {
             // Loadout básico e coerente para gárgulas
-            var robe = new GargishRobe { Hue = 1109 };
-            var skirt = new GargishClothKilt { Hue = 1109 };
-            var boots = new GargishLeatherLegs { Hue = 2101 };
-            var book = new RedBook();
-            var dagger = new Dagger();
-            Item spellBook = new Spellbook();
+            Item innerTorso = isFemale ? (Item) new FemaleGargishClothChest { Hue = 313, LootType = LootType.Newbied } :  (Item) new MaleGargishClothChest { Hue = 313, LootType = LootType.Newbied };
+            Item gloves = isFemale ? (Item)new FemaleGargishClothKilt { Hue = 313, LootType = LootType.Newbied } : (Item)new MaleGargishClothKilt { Hue = 313, LootType = LootType.Newbied };
+            GargoyleClothLegs pants = new GargoyleClothLegs { Hue = 313, LootType = LootType.Newbied };
+            GargishRobe outerTorso = new GargishRobe { Hue = 313 };
+            GargishApron waist = new GargishApron { Hue = 313 };
+            RedBook redBook = new RedBook() { LootType = LootType.Newbied, Location = new Point3D(0, 90, 0) };
+            GargishDagger dagger = new GargishDagger() { LootType = LootType.Newbied, Location = new Point3D(0, 0, 0) };
+            Spellbook firstValid = new Spellbook() { Location = new Point3D(44, 130, 0) };
+            FillStartingMagery(firstValid);
 
-            TryAddItem(m, robe);
-            TryAddItem(m, skirt);
-            TryAddItem(m, boots);
-            TryAddItem(m, spellBook);
-            m.AddToBackpack(dagger);
-            m.AddToBackpack(book);
+            TryAddItem(m, innerTorso);
+            TryAddItem(m, gloves);
+            TryAddItem(m, pants);
+            TryAddItem(m, outerTorso);
+            TryAddItem(m, waist);
+            m.Backpack.DropItem(redBook);
+            m.Backpack.DropItem(dagger);
+            TryAddItem(m, firstValid);
         }
 
         private static int GetHueFromLayer(Mobile m, Layer layer)
         {
             var item = m.FindItemOnLayer(layer);
             return item?.Hue ?? 0;
+        }
+
+        private static void LockAllLayers(Mobile m)
+        {
+            foreach (Layer layer in Enum.GetValues(typeof(Layer)))
+            {
+                if (layer == Layer.Invalid || layer == Layer.Backpack || layer == Layer.Bank)
+                {
+                    continue;
+                }
+                var it = m.FindItemOnLayer(layer);
+                if (it != null)
+                {
+                    it.Movable = false;
+                    it.Visible = false;
+                }
+            }
         }
 
         private static void ClearAllLayers(Mobile m)
@@ -132,7 +152,28 @@ namespace Shard.Startup
 
         private static void TryAddItem(Mobile m, Item it)
         {
-            try { m.AddItem(it); } catch { it?.Delete(); }
+            try
+            {
+                m.AddItem(it);
+            }
+            catch
+            {
+                Console.WriteLine("Item não foi equipado: " + it.Name);
+                it?.Delete();
+            }
+        }
+
+        private static void FillStartingMagery(Spellbook sb)
+        {
+            // IDs desejados (1..64). Bit = (id - 1)
+            int[] ids = { 4, 5, 6, 11, 12, 16, 18, 20, 22, 28, 29, 30 };
+
+            ulong mask = 0;
+            foreach (var id in ids)
+                mask |= 1UL << (id - 1);
+
+            sb.Content = mask; // define exatamente esse conjunto
+            sb.InvalidateProperties();
         }
     }
 }
